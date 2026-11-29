@@ -2,6 +2,11 @@
   "use strict";
 
   const DATA_PATH = "./data/network-leaderboard.json";
+  // Scheduled bot commits do not rebuild GitHub Pages. Read the public snapshot
+  // from main on the deployed site, while keeping local previews self-contained.
+  const LIVE_DATA_PATH = location.hostname === "flyingsparks1130.github.io"
+    ? "https://raw.githubusercontent.com/Flyingsparks1130/dominatornetworkumafantracker/main/data/network-leaderboard.json"
+    : DATA_PATH;
   const CONFIG_PATH = "./config/frontend.json";
   const AUTO_REFRESH_MS = 5 * 60 * 1000;
   const RANK_TIERS = [
@@ -280,7 +285,13 @@
       let snapshot;
       let fallback = false;
       try {
-        snapshot = await fetchJson(DATA_PATH);
+        try {
+          snapshot = await fetchJson(LIVE_DATA_PATH);
+        } catch (error) {
+          if (LIVE_DATA_PATH === DATA_PATH) throw error;
+          console.warn("Live snapshot unavailable; using the deployed snapshot.", error);
+          snapshot = await fetchJson(DATA_PATH);
+        }
       } catch (error) {
         console.warn("Scheduled leaderboard snapshot was unavailable; loading the Chronogenesis fallback.", error);
         snapshot = await buildFallbackSnapshot();
