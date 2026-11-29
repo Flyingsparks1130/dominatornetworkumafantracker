@@ -91,6 +91,17 @@ Chronogenesis remains the source for member, club-detail, report, and archive da
 
 ## Network leaderboard cron
 
+For cron-job.org, use the dispatch-only workflow `.github/workflows/update-network-leaderboard.yml`. It uses the existing GitHub Actions secret `UMA_API_KEY`; no uma.moe key is stored in cron-job.org or sent to the browser.
+
+- URL: `https://api.github.com/repos/Flyingsparks1130/dominatornetworkumafantracker/actions/workflows/update-network-leaderboard.yml/dispatches`
+- Method: `POST`, with the same GitHub authorization headers as the existing Chronogenesis job.
+- Request body: `{"ref":"main","inputs":{"refresh_minutes":"60"}}`
+- Hourly schedule: `17 * * * *` (America/New_York).
+
+A successful cron HTTP response confirms GitHub accepted the trigger. Check the **Update Network Leaderboard** run in GitHub Actions to confirm all club requests and the data commit succeeded. The workflow preserves existing data on API failures and retries pushes that race with other data updates. It has no GitHub cron schedule; cron-job.org controls its timing.
+
+The deployed leaderboard reads the public snapshot directly from `main` because bot commits do not trigger GitHub Pages builds. It falls back to the deployed snapshot if that request fails, and then to Chronogenesis if no snapshot is available. Local previews continue to read the local JSON.
+
 `scripts/update-network-leaderboard.mjs` reads the 15 club IDs from `config/frontend.json`, requests each exact circle from uma.moe, and atomically writes `data/network-leaderboard.json`. It prefers `live_rank` and `live_points`, then automatically uses the stable monthly values during rollover. Partial failures preserve the prior row; a total API failure leaves the entire existing snapshot untouched.
 
 Required environment:
