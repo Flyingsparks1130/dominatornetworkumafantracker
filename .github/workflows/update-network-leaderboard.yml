@@ -1,0 +1,77 @@
+name: Update Network Leaderboard
+
+on:
+  workflow_dispatch:
+    inputs:
+      refresh_minutes:
+        description: Expected time between cron refreshes, in minutes
+        required: false
+        default: "60"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: network-leaderboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: Refresh club rankings
+        env:
+          UMA_API_KEY: ${{ secrets.UMA_API_KEY }}
+          LEADERBOARD_EXPECTED_REFRESH_MINUTES: ${{ inputs.refresh_minutes || '60' }}
+        run: node scripts/update-network-leaderboard.mjs
+
+      - name: Publish leaderboard snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/network-leaderboard.json
+          if git diff --cached --quiet; then
+            echo "No leaderboard changes to publish."
+            exit 0
+          fi
+          git commit -m "Update network leaderboard"
+          for attempt in 1 2 3; do
+            if ! git pull --rebase origin main; then
+              git rebase --abort || true
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep $((attempt * 3))
+          done
+          echo "Could not publish leaderboard after three attempts."
+          exit 1
+
+      - name: Report refresh coverage
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const data = JSON.parse(fs.readFileSync('data/network-leaderboard.json', 'utf8'));
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,
+            `Updated ${data.freshCount}/${data.clubs.length} clubs at ${data.updatedAt}.\n\n` +
+            `Preserved ${data.staleCount} previous club rows.\n`);
+          if (!data.complete) {
+            console.error('Some clubs could not refresh. Their previous data was preserved; see the refresh step for details.');
+            process.exitCode = 1;
+          }
+          NODE
