@@ -23,17 +23,17 @@ Edit `config/frontend.json`. Clubs inherit the target assigned to their tier:
 
 ```json
 "tierTargets": {
-  "S+": 330000000,
-  "S": 250000000,
-  "A+": 130000000,
-  "A": 80000000,
-  "B+": 35000000
+  "S+": 430000000,
+  "S": 330000000,
+  "A+": 180000000,
+  "A": 110000000,
+  "B+": 40000000
 }
 ```
 
 To give one club a temporary exception, add `"targetOverride": 123000000` to that club. Without an override, every club in the same tier automatically shares the tier target.
 
-The frontend and Chronogenesis updater both define 15 clubs. Dominate (`147185239`) is assigned to A+ and inherits the shared 130 million target. All A clubs inherit the shared 80 million target; B+ clubs inherit 35 million.
+The frontend and Chronogenesis updater both define 15 clubs. Dominate (`147185239`) is assigned to A+ and inherits the shared 180 million target. All A clubs inherit the shared 110 million target; B+ clubs inherit 40 million.
 
 ## Animated daily-report host
 
