@@ -39,21 +39,28 @@
         243087649194,
         381102926511
       ],
-      "daily_average": 111998559,
+      "daily_average": 113846114,
       "monthly_average": 1495888241,
-      "fan_count": 743046345,
-      "rank": 737,
-      "updated_at": "2026-12-07T20:25:23.006219",
+      "fan_count": 888597323,
+      "rank": 713,
+      "updated_at": "2026-12-08T19:55:24.959336",
       "is_active": true,
       "rank_diff": 0,
       "names": [
         "Dominion"
       ],
-      "daily_diff": 8005385,
+      "daily_diff": 5183768,
       "is_rolling_updated": 1
     }
   ],
   "club_daily_history": [
+    {
+      "rank": 713,
+      "rank_gain": 25,
+      "interpolated_fan_count": 883413555,
+      "interpolated_fan_gain": 148372595,
+      "actual_date": 7
+    },
     {
       "rank": 738,
       "rank_gain": 11,
@@ -213,6 +220,28 @@
   ],
   "club_friend_profile": [
     {
+      "friend_viewer_id": 851844325037,
+      "name": "Hakky",
+      "leader_chara_id": 1068,
+      "membership": 1,
+      "daily_average": 5319777,
+      "monthly_average": 86010349,
+      "join_time": "2026-09-04T06:00:51",
+      "fan_count": 743812182,
+      "honor_id": 402101,
+      "last_login_time": "2026-12-08T17:35:14",
+      "leader_chara_dress_id": 106810,
+      "support_card_id": 30134,
+      "team_evaluation_point": 337390,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Hakky"
+      ],
+      "daily_diff": 1192822,
+      "monthly_diff": 37210391,
+      "last_month": 167250296
+    },
+    {
       "friend_viewer_id": 188385750381,
       "name": "S",
       "leader_chara_id": 1009,
@@ -255,50 +284,6 @@
       "daily_diff": 846685,
       "monthly_diff": 26646445,
       "last_month": 86187886
-    },
-    {
-      "friend_viewer_id": 943682739027,
-      "name": "Zhorast",
-      "leader_chara_id": 1006,
-      "membership": 1,
-      "daily_average": 3232778,
-      "monthly_average": 66971594,
-      "join_time": "2026-01-03T00:53:20",
-      "fan_count": 893349894,
-      "honor_id": 503103,
-      "last_login_time": "2026-12-07T14:25:45",
-      "leader_chara_dress_id": 102,
-      "support_card_id": 30028,
-      "team_evaluation_point": 187486,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Zhorast"
-      ],
-      "daily_diff": 345,
-      "monthly_diff": 16137996,
-      "last_month": 98074436
-    },
-    {
-      "friend_viewer_id": 148589704968,
-      "name": "Lefebvre",
-      "leader_chara_id": 1052,
-      "membership": 1,
-      "daily_average": 3942093,
-      "monthly_average": 76822406,
-      "join_time": "2026-07-03T10:35:32",
-      "fan_count": 691442844,
-      "honor_id": 104102,
-      "last_login_time": "2026-12-07T12:22:14",
-      "leader_chara_dress_id": 105210,
-      "support_card_id": 30052,
-      "team_evaluation_point": 291525,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Lefebvre"
-      ],
-      "daily_diff": 1516,
-      "monthly_diff": 31005692,
-      "last_month": 111648098
     },
     {
       "friend_viewer_id": 720959339267,
@@ -367,6 +352,73 @@
       "last_month": 0
     },
     {
+      "friend_viewer_id": 361145262740,
+      "name": "RinOfTheStars",
+      "leader_chara_id": 1047,
+      "membership": 1,
+      "daily_average": 4367102,
+      "monthly_average": 92020449,
+      "join_time": "2026-08-02T05:04:29",
+      "fan_count": 642904176,
+      "honor_id": 108304,
+      "last_login_time": "2026-12-08T03:19:00",
+      "leader_chara_dress_id": 104701,
+      "support_card_id": 30007,
+      "team_evaluation_point": 338528,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "RinOfTheStars",
+        "Ryoshma"
+      ],
+      "daily_diff": 509,
+      "monthly_diff": 26077123,
+      "last_month": 132606389
+    },
+    {
+      "friend_viewer_id": 509885311116,
+      "name": "Jazzie",
+      "leader_chara_id": 1032,
+      "membership": 1,
+      "daily_average": 2935091,
+      "monthly_average": 68536225,
+      "join_time": "2026-04-04T08:32:56",
+      "fan_count": 587350144,
+      "honor_id": 103604,
+      "last_login_time": "2026-12-08T10:43:23",
+      "leader_chara_dress_id": 103201,
+      "support_card_id": 30010,
+      "team_evaluation_point": 321419,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Jazzie"
+      ],
+      "daily_diff": 674,
+      "monthly_diff": 20137711,
+      "last_month": 87467471
+    },
+    {
+      "friend_viewer_id": 943682739027,
+      "name": "Zhorast",
+      "leader_chara_id": 1006,
+      "membership": 1,
+      "daily_average": 3172558,
+      "monthly_average": 66971594,
+      "join_time": "2026-01-03T00:53:20",
+      "fan_count": 894441714,
+      "honor_id": 503103,
+      "last_login_time": "2026-12-08T12:41:49",
+      "leader_chara_dress_id": 102,
+      "support_card_id": 30028,
+      "team_evaluation_point": 187486,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Zhorast"
+      ],
+      "daily_diff": 379,
+      "monthly_diff": 17229816,
+      "last_month": 98074436
+    },
+    {
       "friend_viewer_id": 322031799908,
       "name": "Panaz",
       "leader_chara_id": 1004,
@@ -411,6 +463,73 @@
       "last_month": 0
     },
     {
+      "friend_viewer_id": 552053256654,
+      "name": "Neo Ranga",
+      "leader_chara_id": 1037,
+      "membership": 1,
+      "daily_average": 4714169,
+      "monthly_average": 62588005,
+      "join_time": "2026-12-02T00:59:05",
+      "fan_count": 839921051,
+      "honor_id": 402202,
+      "last_login_time": "2026-12-08T12:36:36",
+      "leader_chara_dress_id": 103701,
+      "support_card_id": 30097,
+      "team_evaluation_point": 278947,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Neo Ranga",
+        "Netori"
+      ],
+      "daily_diff": 1712,
+      "monthly_diff": 35915824,
+      "last_month": 138727927
+    },
+    {
+      "friend_viewer_id": 381102926511,
+      "name": "Eclair",
+      "leader_chara_id": 1087,
+      "membership": 1,
+      "daily_average": 8170520,
+      "monthly_average": 68664266,
+      "join_time": "2026-12-02T00:08:54",
+      "fan_count": 562248610,
+      "honor_id": 310118,
+      "last_login_time": "2026-12-08T17:07:13",
+      "leader_chara_dress_id": 108701,
+      "support_card_id": 30137,
+      "team_evaluation_point": 292838,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Eclair"
+      ],
+      "daily_diff": 1282584,
+      "monthly_diff": 42980132,
+      "last_month": 264158700
+    },
+    {
+      "friend_viewer_id": 192309254772,
+      "name": "NPC",
+      "leader_chara_id": 1004,
+      "membership": 1,
+      "daily_average": 4208720,
+      "monthly_average": 73301006,
+      "join_time": "2026-10-02T01:20:10",
+      "fan_count": 810977661,
+      "honor_id": 402102,
+      "last_login_time": "2026-12-08T13:08:00",
+      "leader_chara_dress_id": 100430,
+      "support_card_id": 30101,
+      "team_evaluation_point": 343813,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "NPC"
+      ],
+      "daily_diff": 3616,
+      "monthly_diff": 47510513,
+      "last_month": 114419187
+    },
+    {
       "friend_viewer_id": 481424049512,
       "name": "Bra",
       "leader_chara_id": 1013,
@@ -431,6 +550,361 @@
       "daily_diff": 0,
       "monthly_diff": 0,
       "last_month": 0
+    },
+    {
+      "friend_viewer_id": 724145271797,
+      "name": "axdzcs",
+      "leader_chara_id": 1001,
+      "membership": 1,
+      "daily_average": 3561468,
+      "monthly_average": 93282755,
+      "join_time": "2026-06-02T11:25:18",
+      "fan_count": 1012204085,
+      "honor_id": 101504,
+      "last_login_time": "2026-12-08T18:00:17",
+      "leader_chara_dress_id": 100101,
+      "support_card_id": 30101,
+      "team_evaluation_point": 379764,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "axdzcs"
+      ],
+      "daily_diff": 1403,
+      "monthly_diff": 22080467,
+      "last_month": 110173314
+    },
+    {
+      "friend_viewer_id": 520305136898,
+      "name": "Falris",
+      "leader_chara_id": 1018,
+      "membership": 1,
+      "daily_average": 2687002,
+      "monthly_average": 54074667,
+      "join_time": "2026-06-05T17:41:56",
+      "fan_count": 589833111,
+      "honor_id": 401101,
+      "last_login_time": "2026-12-08T17:17:42",
+      "leader_chara_dress_id": 101826,
+      "support_card_id": 20050,
+      "team_evaluation_point": 320448,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Falris"
+      ],
+      "daily_diff": 1441,
+      "monthly_diff": 16317974,
+      "last_month": 84565955
+    },
+    {
+      "friend_viewer_id": 951218984109,
+      "name": "Flareon",
+      "leader_chara_id": 1022,
+      "membership": 1,
+      "daily_average": 2895479,
+      "monthly_average": 61908422,
+      "join_time": "2026-01-04T17:41:53",
+      "fan_count": 677226630,
+      "honor_id": 105903,
+      "last_login_time": "2026-12-08T13:55:08",
+      "leader_chara_dress_id": 102201,
+      "support_card_id": 30052,
+      "team_evaluation_point": 338701,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Flareon"
+      ],
+      "daily_diff": 1196,
+      "monthly_diff": 42253896,
+      "last_month": 65427835
+    },
+    {
+      "friend_viewer_id": 162429206789,
+      "name": "WL",
+      "leader_chara_id": 1020,
+      "membership": 1,
+      "daily_average": 3151396,
+      "monthly_average": 69733633,
+      "join_time": "2026-04-06T21:15:29",
+      "fan_count": 668192259,
+      "honor_id": 100705,
+      "last_login_time": "2026-12-08T05:03:01",
+      "leader_chara_dress_id": 102001,
+      "support_card_id": 30028,
+      "team_evaluation_point": 227486,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "WL"
+      ],
+      "daily_diff": 807,
+      "monthly_diff": 30452386,
+      "last_month": 85324351
+    },
+    {
+      "friend_viewer_id": 289626544460,
+      "name": "Farelet",
+      "leader_chara_id": 1002,
+      "membership": 1,
+      "daily_average": 2584696,
+      "monthly_average": 53377035,
+      "join_time": "2026-04-04T19:12:07",
+      "fan_count": 649683147,
+      "honor_id": 101602,
+      "last_login_time": "2026-12-08T16:26:18",
+      "leader_chara_dress_id": 100201,
+      "support_card_id": 30015,
+      "team_evaluation_point": 336617,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Farelet"
+      ],
+      "daily_diff": 942,
+      "monthly_diff": 16878166,
+      "last_month": 78885508
+    },
+    {
+      "friend_viewer_id": 567001260730,
+      "name": "Hawk",
+      "leader_chara_id": 1013,
+      "membership": 1,
+      "daily_average": 2767452,
+      "monthly_average": 63784620,
+      "join_time": "2026-04-02T11:19:20",
+      "fan_count": 730836384,
+      "honor_id": 100507,
+      "last_login_time": "2026-12-08T14:00:46",
+      "leader_chara_dress_id": 101302,
+      "support_card_id": 30052,
+      "team_evaluation_point": 326822,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Hawk"
+      ],
+      "daily_diff": 3200,
+      "monthly_diff": 23335239,
+      "last_month": 85509103
+    },
+    {
+      "friend_viewer_id": 243087649194,
+      "name": "GoonSkizo67",
+      "leader_chara_id": 1025,
+      "membership": 1,
+      "daily_average": 3290639,
+      "monthly_average": 60747927,
+      "join_time": "2026-09-02T03:47:25",
+      "fan_count": 641713702,
+      "honor_id": 100941,
+      "last_login_time": "2026-12-08T18:59:52",
+      "leader_chara_dress_id": 102501,
+      "support_card_id": 30010,
+      "team_evaluation_point": 337654,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "GoonSkizo67",
+        "HolyUma"
+      ],
+      "daily_diff": 1082337,
+      "monthly_diff": 38664393,
+      "last_month": 83148925
+    },
+    {
+      "friend_viewer_id": 114638312176,
+      "name": "Aurum",
+      "leader_chara_id": 1057,
+      "membership": 1,
+      "daily_average": 4646696,
+      "monthly_average": 109673568,
+      "join_time": "2026-11-02T08:09:18",
+      "fan_count": 1333968918,
+      "honor_id": 402101,
+      "last_login_time": "2026-12-08T16:21:40",
+      "leader_chara_dress_id": 105701,
+      "support_card_id": 30097,
+      "team_evaluation_point": 358726,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Aurum"
+      ],
+      "daily_diff": 1435,
+      "monthly_diff": 29856545,
+      "last_month": 141559167
+    },
+    {
+      "friend_viewer_id": 724000614003,
+      "name": "hawkowl124",
+      "leader_chara_id": 1046,
+      "membership": 1,
+      "daily_average": 2627469,
+      "monthly_average": 61173008,
+      "join_time": "2026-06-02T11:36:47",
+      "fan_count": 777398881,
+      "honor_id": 330101,
+      "last_login_time": "2026-12-08T10:05:49",
+      "leader_chara_dress_id": 104601,
+      "support_card_id": 30004,
+      "team_evaluation_point": 341116,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "hawkowl124"
+      ],
+      "daily_diff": 1229,
+      "monthly_diff": 20101105,
+      "last_month": 78028820
+    },
+    {
+      "friend_viewer_id": 678160846898,
+      "name": "xArchive",
+      "leader_chara_id": 1046,
+      "membership": 1,
+      "daily_average": 9035753,
+      "monthly_average": 277009261,
+      "join_time": "2026-12-02T04:25:28",
+      "fan_count": 2190361582,
+      "honor_id": 100942,
+      "last_login_time": "2026-12-08T15:43:11",
+      "leader_chara_dress_id": 104601,
+      "support_card_id": 30101,
+      "team_evaluation_point": 250685,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "xArchive"
+      ],
+      "daily_diff": 1749,
+      "monthly_diff": 47427727,
+      "last_month": 282900431
+    },
+    {
+      "friend_viewer_id": 611037576323,
+      "name": "Purge",
+      "leader_chara_id": 1018,
+      "membership": 1,
+      "daily_average": 3639150,
+      "monthly_average": 91315669,
+      "join_time": "2026-03-06T19:57:20",
+      "fan_count": 920498749,
+      "honor_id": 409101,
+      "last_login_time": "2026-12-08T17:18:55",
+      "leader_chara_dress_id": 101826,
+      "support_card_id": 30052,
+      "team_evaluation_point": 366310,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Purge"
+      ],
+      "daily_diff": 970905,
+      "monthly_diff": 25728188,
+      "last_month": 111486450
+    },
+    {
+      "friend_viewer_id": 625126838820,
+      "name": "Beep",
+      "leader_chara_id": 1030,
+      "membership": 1,
+      "daily_average": 2351554,
+      "monthly_average": 60489224,
+      "join_time": "2025-11-04T12:09:30",
+      "fan_count": 611157041,
+      "honor_id": 411101,
+      "last_login_time": "2026-12-08T02:55:51",
+      "leader_chara_dress_id": 103040,
+      "support_card_id": 30010,
+      "team_evaluation_point": 335238,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Beep"
+      ],
+      "daily_diff": 418,
+      "monthly_diff": 10747084,
+      "last_month": 75113648
+    },
+    {
+      "friend_viewer_id": 411751852196,
+      "name": "Zangona ",
+      "leader_chara_id": 1087,
+      "membership": 3,
+      "daily_average": 8827998,
+      "monthly_average": 97515002,
+      "join_time": "2026-05-03T23:30:45",
+      "fan_count": 721472858,
+      "honor_id": 410201,
+      "last_login_time": "2026-12-08T19:08:21",
+      "leader_chara_dress_id": 108701,
+      "support_card_id": 30101,
+      "team_evaluation_point": 329232,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Zangona "
+      ],
+      "daily_diff": 1117765,
+      "monthly_diff": 51141962,
+      "last_month": 273331703
+    },
+    {
+      "friend_viewer_id": 455170425753,
+      "name": "luna",
+      "leader_chara_id": 1065,
+      "membership": 1,
+      "daily_average": 3778379,
+      "monthly_average": 60335292,
+      "join_time": "2026-10-03T04:03:28",
+      "fan_count": 342093053,
+      "honor_id": 100106,
+      "last_login_time": "2026-12-08T19:22:37",
+      "leader_chara_dress_id": 106501,
+      "support_card_id": 30137,
+      "team_evaluation_point": 306539,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "luna",
+        "manifesting",
+        "luna"
+      ],
+      "daily_diff": 1055,
+      "monthly_diff": 23048085,
+      "last_month": 116014130
+    },
+    {
+      "friend_viewer_id": 969869280881,
+      "name": "CoolkidzfromVN",
+      "leader_chara_id": 1068,
+      "membership": 1,
+      "daily_average": 8607249,
+      "monthly_average": 234842861,
+      "join_time": "2026-11-02T07:41:21",
+      "fan_count": 1473783221,
+      "honor_id": 402101,
+      "last_login_time": "2026-12-08T19:32:28",
+      "leader_chara_dress_id": 106810,
+      "support_card_id": 30137,
+      "team_evaluation_point": 360499,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "CoolkidzfromVN"
+      ],
+      "daily_diff": 1228135,
+      "monthly_diff": 57134077,
+      "last_month": 265429533
+    },
+    {
+      "friend_viewer_id": 783294900574,
+      "name": "Mystic＿MrAF",
+      "leader_chara_id": 1015,
+      "membership": 1,
+      "daily_average": 3507239,
+      "monthly_average": 62528331,
+      "join_time": "2026-10-03T01:11:08",
+      "fan_count": 541152053,
+      "honor_id": 100901,
+      "last_login_time": "2026-12-08T16:16:18",
+      "leader_chara_dress_id": 101510,
+      "support_card_id": 30101,
+      "team_evaluation_point": 295335,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Mystic＿MrAF"
+      ],
+      "daily_diff": 2188,
+      "monthly_diff": 27107775,
+      "last_month": 105457175
     },
     {
       "friend_viewer_id": 430066260543,
@@ -455,73 +929,6 @@
       "last_month": 38245558
     },
     {
-      "friend_viewer_id": 361145262740,
-      "name": "RinOfTheStars",
-      "leader_chara_id": 1047,
-      "membership": 1,
-      "daily_average": 4384778,
-      "monthly_average": 92020449,
-      "join_time": "2026-08-02T05:04:29",
-      "fan_count": 641437554,
-      "honor_id": 108304,
-      "last_login_time": "2026-12-07T10:51:56",
-      "leader_chara_dress_id": 104701,
-      "support_card_id": 30007,
-      "team_evaluation_point": 338528,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "RinOfTheStars",
-        "Ryoshma"
-      ],
-      "daily_diff": 1215,
-      "monthly_diff": 24610501,
-      "last_month": 132606389
-    },
-    {
-      "friend_viewer_id": 381102926511,
-      "name": "Eclair",
-      "leader_chara_id": 1087,
-      "membership": 1,
-      "daily_average": 8403936,
-      "monthly_average": 68664266,
-      "join_time": "2026-12-02T00:08:54",
-      "fan_count": 549248486,
-      "honor_id": 310118,
-      "last_login_time": "2026-12-07T18:29:12",
-      "leader_chara_dress_id": 108701,
-      "support_card_id": 30137,
-      "team_evaluation_point": 290744,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Eclair"
-      ],
-      "daily_diff": 0,
-      "monthly_diff": 29980008,
-      "last_month": 264158700
-    },
-    {
-      "friend_viewer_id": 620966193012,
-      "name": "Uninichu",
-      "leader_chara_id": 1003,
-      "membership": 1,
-      "daily_average": 6941566,
-      "monthly_average": 105467231,
-      "join_time": "2025-11-02T00:54:56",
-      "fan_count": 874572099,
-      "honor_id": 102103,
-      "last_login_time": "2026-12-07T18:06:02",
-      "leader_chara_dress_id": 100301,
-      "support_card_id": 30107,
-      "team_evaluation_point": 342876,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Uninichu"
-      ],
-      "daily_diff": 1024093,
-      "monthly_diff": 39984930,
-      "last_month": 211898642
-    },
-    {
       "friend_viewer_id": 655866066186,
       "name": "Orion",
       "leader_chara_id": 1015,
@@ -542,96 +949,6 @@
       "daily_diff": 0,
       "monthly_diff": 0,
       "last_month": 44791845
-    },
-    {
-      "friend_viewer_id": 520305136898,
-      "name": "Falris",
-      "leader_chara_id": 1018,
-      "membership": 1,
-      "daily_average": 2691657,
-      "monthly_average": 54074667,
-      "join_time": "2026-06-05T17:41:56",
-      "fan_count": 586030838,
-      "honor_id": 401101,
-      "last_login_time": "2026-12-07T19:22:05",
-      "leader_chara_dress_id": 101826,
-      "support_card_id": 20050,
-      "team_evaluation_point": 320448,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Falris"
-      ],
-      "daily_diff": 349595,
-      "monthly_diff": 12515701,
-      "last_month": 84565955
-    },
-    {
-      "friend_viewer_id": 783294900574,
-      "name": "Mystic＿MrAF",
-      "leader_chara_id": 1015,
-      "membership": 1,
-      "daily_average": 3426837,
-      "monthly_average": 62528331,
-      "join_time": "2026-10-03T01:11:08",
-      "fan_count": 534849755,
-      "honor_id": 100901,
-      "last_login_time": "2026-12-07T16:54:13",
-      "leader_chara_dress_id": 101510,
-      "support_card_id": 30101,
-      "team_evaluation_point": 295335,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Mystic＿MrAF"
-      ],
-      "daily_diff": 2049,
-      "monthly_diff": 20805477,
-      "last_month": 105457175
-    },
-    {
-      "friend_viewer_id": 455170425753,
-      "name": "luna",
-      "leader_chara_id": 1065,
-      "membership": 1,
-      "daily_average": 3793581,
-      "monthly_average": 60335292,
-      "join_time": "2026-10-03T04:03:28",
-      "fan_count": 339053534,
-      "honor_id": 100106,
-      "last_login_time": "2026-12-07T17:44:42",
-      "leader_chara_dress_id": 106501,
-      "support_card_id": 30137,
-      "team_evaluation_point": 303965,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "luna",
-        "manifesting",
-        "luna"
-      ],
-      "daily_diff": 1052,
-      "monthly_diff": 20008566,
-      "last_month": 116014130
-    },
-    {
-      "friend_viewer_id": 523077102286,
-      "name": "RuseMaster",
-      "leader_chara_id": 1060,
-      "membership": 1,
-      "daily_average": 3533799,
-      "monthly_average": 73526369,
-      "join_time": "2026-10-02T00:43:07",
-      "fan_count": 751922961,
-      "honor_id": 104304,
-      "last_login_time": "2026-12-07T12:01:47",
-      "leader_chara_dress_id": 106050,
-      "support_card_id": 30010,
-      "team_evaluation_point": 326795,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "RuseMaster"
-      ],
-      "daily_diff": 1625,
-      "monthly_diff": 18928474,
-      "last_month": 109769297
     },
     {
       "friend_viewer_id": 969878256879,
@@ -656,338 +973,72 @@
       "last_month": 63722440
     },
     {
-      "friend_viewer_id": 552053256654,
-      "name": "Neo Ranga",
-      "leader_chara_id": 1037,
+      "friend_viewer_id": 620966193012,
+      "name": "Uninichu",
+      "leader_chara_id": 1003,
       "membership": 1,
-      "daily_average": 4686980,
-      "monthly_average": 62588005,
-      "join_time": "2026-12-02T00:59:05",
-      "fan_count": 835990118,
-      "honor_id": 402202,
-      "last_login_time": "2026-12-07T17:49:46",
-      "leader_chara_dress_id": 103701,
-      "support_card_id": 30097,
-      "team_evaluation_point": 278947,
-      "updated_at": "2026-12-07T20:25:23.006219",
+      "daily_average": 6968319,
+      "monthly_average": 105467231,
+      "join_time": "2025-11-02T00:54:56",
+      "fan_count": 882464026,
+      "honor_id": 102103,
+      "last_login_time": "2026-12-08T17:52:48",
+      "leader_chara_dress_id": 100301,
+      "support_card_id": 30107,
+      "team_evaluation_point": 342876,
+      "updated_at": "2026-12-08T19:55:24.959336",
       "names": [
-        "Neo Ranga",
-        "Netori"
+        "Uninichu"
       ],
-      "daily_diff": 1002748,
-      "monthly_diff": 31984891,
-      "last_month": 138727927
+      "daily_diff": 1060455,
+      "monthly_diff": 47876857,
+      "last_month": 211898642
     },
     {
-      "friend_viewer_id": 724145271797,
-      "name": "axdzcs",
-      "leader_chara_id": 1001,
+      "friend_viewer_id": 523077102286,
+      "name": "RuseMaster",
+      "leader_chara_id": 1060,
       "membership": 1,
-      "daily_average": 3609079,
-      "monthly_average": 93282755,
-      "join_time": "2026-06-02T11:25:18",
-      "fan_count": 1008163771,
-      "honor_id": 101504,
-      "last_login_time": "2026-12-07T13:20:12",
-      "leader_chara_dress_id": 100101,
-      "support_card_id": 30101,
-      "team_evaluation_point": 378861,
-      "updated_at": "2026-12-07T20:25:23.006219",
+      "daily_average": 3574893,
+      "monthly_average": 73526369,
+      "join_time": "2026-10-02T00:43:07",
+      "fan_count": 761447495,
+      "honor_id": 104304,
+      "last_login_time": "2026-12-08T14:09:42",
+      "leader_chara_dress_id": 106050,
+      "support_card_id": 30010,
+      "team_evaluation_point": 326795,
+      "updated_at": "2026-12-08T19:55:24.959336",
       "names": [
-        "axdzcs"
+        "RuseMaster"
       ],
-      "daily_diff": 614,
-      "monthly_diff": 18040153,
-      "last_month": 110173314
-    },
-    {
-      "friend_viewer_id": 951218984109,
-      "name": "Flareon",
-      "leader_chara_id": 1022,
-      "membership": 1,
-      "daily_average": 2857619,
-      "monthly_average": 61908422,
-      "join_time": "2026-01-04T17:41:53",
-      "fan_count": 673783508,
-      "honor_id": 105903,
-      "last_login_time": "2026-12-07T15:49:32",
-      "leader_chara_dress_id": 102201,
-      "support_card_id": 30052,
-      "team_evaluation_point": 338701,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Flareon"
-      ],
-      "daily_diff": 1367,
-      "monthly_diff": 38810774,
-      "last_month": 65427835
-    },
-    {
-      "friend_viewer_id": 162429206789,
-      "name": "WL",
-      "leader_chara_id": 1020,
-      "membership": 1,
-      "daily_average": 3109779,
-      "monthly_average": 69733633,
-      "join_time": "2026-04-06T21:15:29",
-      "fan_count": 665867279,
-      "honor_id": 100705,
-      "last_login_time": "2026-12-07T07:40:35",
-      "leader_chara_dress_id": 102001,
-      "support_card_id": 30028,
-      "team_evaluation_point": 227486,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "WL"
-      ],
-      "daily_diff": 1493,
-      "monthly_diff": 28127406,
-      "last_month": 85324351
-    },
-    {
-      "friend_viewer_id": 289626544460,
-      "name": "Farelet",
-      "leader_chara_id": 1002,
-      "membership": 1,
-      "daily_average": 2548090,
-      "monthly_average": 53377035,
-      "join_time": "2026-04-04T19:12:07",
-      "fan_count": 646969766,
-      "honor_id": 101602,
-      "last_login_time": "2026-12-07T18:03:23",
-      "leader_chara_dress_id": 100201,
-      "support_card_id": 30015,
-      "team_evaluation_point": 336617,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Farelet"
-      ],
-      "daily_diff": 1253,
-      "monthly_diff": 14164785,
-      "last_month": 78885508
+      "daily_diff": 3307,
+      "monthly_diff": 28453008,
+      "last_month": 109769297
     },
     {
       "friend_viewer_id": 245591188243,
       "name": "Yama",
       "leader_chara_id": 1049,
       "membership": 1,
-      "daily_average": 3192708,
+      "daily_average": 3266624,
       "monthly_average": 76579306,
       "join_time": "2026-12-02T02:45:07",
-      "fan_count": 1147486011,
+      "fan_count": 1151476745,
       "honor_id": 100503,
-      "last_login_time": "2026-12-07T18:08:18",
+      "last_login_time": "2026-12-08T17:22:55",
       "leader_chara_dress_id": 104901,
       "support_card_id": 30101,
       "team_evaluation_point": 323395,
-      "updated_at": "2026-12-07T20:25:23.006219",
+      "updated_at": "2026-12-08T19:55:24.959336",
       "names": [
         "Yama",
         "GoJP6Days",
         "Yama"
       ],
-      "daily_diff": 610133,
-      "monthly_diff": 38893948,
+      "daily_diff": 586846,
+      "monthly_diff": 42884682,
       "last_month": 79314658
-    },
-    {
-      "friend_viewer_id": 243087649194,
-      "name": "GoonSkizo67",
-      "leader_chara_id": 1025,
-      "membership": 1,
-      "daily_average": 3225586,
-      "monthly_average": 60747927,
-      "join_time": "2026-09-02T03:47:25",
-      "fan_count": 638365190,
-      "honor_id": 100941,
-      "last_login_time": "2026-12-07T13:14:28",
-      "leader_chara_dress_id": 102501,
-      "support_card_id": 30010,
-      "team_evaluation_point": 337654,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "GoonSkizo67",
-        "HolyUma"
-      ],
-      "daily_diff": 1804,
-      "monthly_diff": 35315881,
-      "last_month": 83148925
-    },
-    {
-      "friend_viewer_id": 509885311116,
-      "name": "Jazzie",
-      "leader_chara_id": 1032,
-      "membership": 1,
-      "daily_average": 2923616,
-      "monthly_average": 68536225,
-      "join_time": "2026-04-04T08:32:56",
-      "fan_count": 585409312,
-      "honor_id": 103604,
-      "last_login_time": "2026-12-07T10:24:17",
-      "leader_chara_dress_id": 103201,
-      "support_card_id": 30010,
-      "team_evaluation_point": 321419,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Jazzie"
-      ],
-      "daily_diff": 1081,
-      "monthly_diff": 18196879,
-      "last_month": 87467471
-    },
-    {
-      "friend_viewer_id": 192309254772,
-      "name": "NPC",
-      "leader_chara_id": 1004,
-      "membership": 1,
-      "daily_average": 4170780,
-      "monthly_average": 73301006,
-      "join_time": "2026-10-02T01:20:10",
-      "fan_count": 800563668,
-      "honor_id": 402102,
-      "last_login_time": "2026-12-07T13:37:51",
-      "leader_chara_dress_id": 100430,
-      "support_card_id": 30101,
-      "team_evaluation_point": 343813,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "NPC"
-      ],
-      "daily_diff": 1794,
-      "monthly_diff": 37096520,
-      "last_month": 114419187
-    },
-    {
-      "friend_viewer_id": 625126838820,
-      "name": "Beep",
-      "leader_chara_id": 1030,
-      "membership": 1,
-      "daily_average": 2384261,
-      "monthly_average": 60489224,
-      "join_time": "2025-11-04T12:09:30",
-      "fan_count": 609952643,
-      "honor_id": 411101,
-      "last_login_time": "2026-12-07T01:29:44",
-      "leader_chara_dress_id": 103040,
-      "support_card_id": 30010,
-      "team_evaluation_point": 335238,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Beep"
-      ],
-      "daily_diff": 391,
-      "monthly_diff": 9542686,
-      "last_month": 75113648
-    },
-    {
-      "friend_viewer_id": 411751852196,
-      "name": "Zangona ",
-      "leader_chara_id": 1087,
-      "membership": 3,
-      "daily_average": 8921514,
-      "monthly_average": 97515002,
-      "join_time": "2026-05-03T23:30:45",
-      "fan_count": 715908764,
-      "honor_id": 410201,
-      "last_login_time": "2026-12-07T17:01:44",
-      "leader_chara_dress_id": 108701,
-      "support_card_id": 30101,
-      "team_evaluation_point": 329232,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Zangona "
-      ],
-      "daily_diff": 1101657,
-      "monthly_diff": 45577868,
-      "last_month": 273331703
-    },
-    {
-      "friend_viewer_id": 114638312176,
-      "name": "Aurum",
-      "leader_chara_id": 1057,
-      "membership": 1,
-      "daily_average": 4702520,
-      "monthly_average": 109673568,
-      "join_time": "2026-11-02T08:09:18",
-      "fan_count": 1330837837,
-      "honor_id": 402101,
-      "last_login_time": "2026-12-07T18:23:43",
-      "leader_chara_dress_id": 105701,
-      "support_card_id": 30097,
-      "team_evaluation_point": 357751,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Aurum"
-      ],
-      "daily_diff": 1003586,
-      "monthly_diff": 26725464,
-      "last_month": 141559167
-    },
-    {
-      "friend_viewer_id": 724000614003,
-      "name": "hawkowl124",
-      "leader_chara_id": 1046,
-      "membership": 1,
-      "daily_average": 2576342,
-      "monthly_average": 61173008,
-      "join_time": "2026-06-02T11:36:47",
-      "fan_count": 773859278,
-      "honor_id": 330101,
-      "last_login_time": "2026-12-07T09:50:58",
-      "leader_chara_dress_id": 104601,
-      "support_card_id": 30004,
-      "team_evaluation_point": 341116,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "hawkowl124"
-      ],
-      "daily_diff": 1431,
-      "monthly_diff": 16561502,
-      "last_month": 78028820
-    },
-    {
-      "friend_viewer_id": 678160846898,
-      "name": "xArchive",
-      "leader_chara_id": 1046,
-      "membership": 1,
-      "daily_average": 9079609,
-      "monthly_average": 277009261,
-      "join_time": "2026-12-02T04:25:28",
-      "fan_count": 2185322948,
-      "honor_id": 100942,
-      "last_login_time": "2026-12-07T18:11:33",
-      "leader_chara_dress_id": 104601,
-      "support_card_id": 30101,
-      "team_evaluation_point": 250685,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "xArchive"
-      ],
-      "daily_diff": 2431,
-      "monthly_diff": 42389093,
-      "last_month": 282900431
-    },
-    {
-      "friend_viewer_id": 611037576323,
-      "name": "Purge",
-      "leader_chara_id": 1018,
-      "membership": 1,
-      "daily_average": 3578927,
-      "monthly_average": 91315669,
-      "join_time": "2026-03-06T19:57:20",
-      "fan_count": 914651404,
-      "honor_id": 409101,
-      "last_login_time": "2026-12-07T19:14:45",
-      "leader_chara_dress_id": 101826,
-      "support_card_id": 30052,
-      "team_evaluation_point": 358289,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Purge"
-      ],
-      "daily_diff": 357882,
-      "monthly_diff": 19880843,
-      "last_month": 111486450
     },
     {
       "friend_viewer_id": 354318784563,
@@ -1100,92 +1151,26 @@
       "last_month": 0
     },
     {
-      "friend_viewer_id": 969869280881,
-      "name": "CoolkidzfromVN",
-      "leader_chara_id": 1068,
-      "membership": 1,
-      "daily_average": 8592569,
-      "monthly_average": 234842861,
-      "join_time": "2026-11-02T07:41:21",
-      "fan_count": 1462298152,
-      "honor_id": 402101,
-      "last_login_time": "2026-12-07T20:05:11",
-      "leader_chara_dress_id": 106810,
-      "support_card_id": 30137,
-      "team_evaluation_point": 360499,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "CoolkidzfromVN"
-      ],
-      "daily_diff": 1217584,
-      "monthly_diff": 45649008,
-      "last_month": 265429533
-    },
-    {
-      "friend_viewer_id": 567001260730,
-      "name": "Hawk",
-      "leader_chara_id": 1013,
-      "membership": 1,
-      "daily_average": 2746305,
-      "monthly_average": 63784620,
-      "join_time": "2026-04-02T11:19:20",
-      "fan_count": 721621446,
-      "honor_id": 100507,
-      "last_login_time": "2026-12-07T11:22:54",
-      "leader_chara_dress_id": 101302,
-      "support_card_id": 30052,
-      "team_evaluation_point": 326822,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Hawk"
-      ],
-      "daily_diff": 1137,
-      "monthly_diff": 14120301,
-      "last_month": 85509103
-    },
-    {
       "friend_viewer_id": 993413561706,
       "name": "emanmanmanman",
       "leader_chara_id": 1005,
       "membership": 1,
-      "daily_average": 3498444,
+      "daily_average": 3524471,
       "monthly_average": 70221497,
       "join_time": "2026-06-02T11:09:22",
-      "fan_count": 1039487683,
+      "fan_count": 1044273645,
       "honor_id": 100601,
-      "last_login_time": "2026-12-07T20:17:22",
+      "last_login_time": "2026-12-08T18:02:11",
       "leader_chara_dress_id": 100501,
       "support_card_id": 30016,
       "team_evaluation_point": 320195,
-      "updated_at": "2026-12-07T20:25:23.006219",
+      "updated_at": "2026-12-08T19:55:24.959336",
       "names": [
         "emanmanmanman"
       ],
-      "daily_diff": 735606,
-      "monthly_diff": 23965243,
+      "daily_diff": 354683,
+      "monthly_diff": 28751205,
       "last_month": 103651307
-    },
-    {
-      "friend_viewer_id": 851844325037,
-      "name": "Hakky",
-      "leader_chara_id": 1068,
-      "membership": 1,
-      "daily_average": 5247778,
-      "monthly_average": 86010349,
-      "join_time": "2026-09-04T06:00:51",
-      "fan_count": 732435103,
-      "honor_id": 402101,
-      "last_login_time": "2026-12-07T18:13:10",
-      "leader_chara_dress_id": 106810,
-      "support_card_id": 30134,
-      "team_evaluation_point": 336053,
-      "updated_at": "2026-12-07T20:25:23.006219",
-      "names": [
-        "Hakky"
-      ],
-      "daily_diff": 1571649,
-      "monthly_diff": 25833312,
-      "last_month": 167250296
     },
     {
       "friend_viewer_id": 623758521993,
@@ -1208,6 +1193,28 @@
       "daily_diff": 0,
       "monthly_diff": 0,
       "last_month": 0
+    },
+    {
+      "friend_viewer_id": 148589704968,
+      "name": "Lefebvre",
+      "leader_chara_id": 1052,
+      "membership": 1,
+      "daily_average": 3962563,
+      "monthly_average": 76822406,
+      "join_time": "2026-07-03T10:35:32",
+      "fan_count": 696657985,
+      "honor_id": 104102,
+      "last_login_time": "2026-12-08T11:57:29",
+      "leader_chara_dress_id": 105210,
+      "support_card_id": 30052,
+      "team_evaluation_point": 291525,
+      "updated_at": "2026-12-08T19:55:24.959336",
+      "names": [
+        "Lefebvre"
+      ],
+      "daily_diff": 1811,
+      "monthly_diff": 36220833,
+      "last_month": 111648098
     },
     {
       "friend_viewer_id": 294701466980,
@@ -1371,6 +1378,14 @@
       "adjusted_fan_gain_cumulative": 25721878
     },
     {
+      "friend_viewer_id": 114638312176,
+      "friend_name": "Aurum",
+      "actual_date": 7,
+      "interpolated_fan_count": 1333967483,
+      "adjusted_interpolated_fan_gain": 4133232,
+      "adjusted_fan_gain_cumulative": 29855110
+    },
+    {
       "friend_viewer_id": 148589704968,
       "friend_name": "Lefebvre",
       "actual_date": 1,
@@ -1417,6 +1432,14 @@
       "interpolated_fan_count": 691441328,
       "adjusted_interpolated_fan_gain": 4679010,
       "adjusted_fan_gain_cumulative": 31004176
+    },
+    {
+      "friend_viewer_id": 148589704968,
+      "friend_name": "Lefebvre",
+      "actual_date": 7,
+      "interpolated_fan_count": 696656174,
+      "adjusted_interpolated_fan_gain": 5214846,
+      "adjusted_fan_gain_cumulative": 36219022
     },
     {
       "friend_viewer_id": 162429206789,
@@ -1467,6 +1490,14 @@
       "adjusted_fan_gain_cumulative": 28125913
     },
     {
+      "friend_viewer_id": 162429206789,
+      "friend_name": "WL",
+      "actual_date": 7,
+      "interpolated_fan_count": 668191452,
+      "adjusted_interpolated_fan_gain": 2325666,
+      "adjusted_fan_gain_cumulative": 30451579
+    },
+    {
       "friend_viewer_id": 192309254772,
       "friend_name": "NPC",
       "actual_date": 1,
@@ -1513,6 +1544,14 @@
       "interpolated_fan_count": 800561874,
       "adjusted_interpolated_fan_gain": 5536601,
       "adjusted_fan_gain_cumulative": 37094726
+    },
+    {
+      "friend_viewer_id": 192309254772,
+      "friend_name": "NPC",
+      "actual_date": 7,
+      "interpolated_fan_count": 810974045,
+      "adjusted_interpolated_fan_gain": 10412171,
+      "adjusted_fan_gain_cumulative": 47506897
     },
     {
       "friend_viewer_id": 243087649194,
@@ -1563,6 +1602,14 @@
       "adjusted_fan_gain_cumulative": 35314077
     },
     {
+      "friend_viewer_id": 243087649194,
+      "friend_name": "GoonSkizo67",
+      "actual_date": 7,
+      "interpolated_fan_count": 640631365,
+      "adjusted_interpolated_fan_gain": 2267979,
+      "adjusted_fan_gain_cumulative": 37582056
+    },
+    {
       "friend_viewer_id": 245591188243,
       "friend_name": "Yama",
       "actual_date": 1,
@@ -1609,6 +1656,14 @@
       "interpolated_fan_count": 1146875878,
       "adjusted_interpolated_fan_gain": 5853692,
       "adjusted_fan_gain_cumulative": 38283815
+    },
+    {
+      "friend_viewer_id": 245591188243,
+      "friend_name": "Yama",
+      "actual_date": 7,
+      "interpolated_fan_count": 1150889899,
+      "adjusted_interpolated_fan_gain": 4014021,
+      "adjusted_fan_gain_cumulative": 42297836
     },
     {
       "friend_viewer_id": 289626544460,
@@ -1659,6 +1714,14 @@
       "adjusted_fan_gain_cumulative": 14163532
     },
     {
+      "friend_viewer_id": 289626544460,
+      "friend_name": "Farelet",
+      "actual_date": 7,
+      "interpolated_fan_count": 649682205,
+      "adjusted_interpolated_fan_gain": 2713692,
+      "adjusted_fan_gain_cumulative": 16877224
+    },
+    {
       "friend_viewer_id": 361145262740,
       "friend_name": "RinOfTheStars",
       "actual_date": 1,
@@ -1705,6 +1768,14 @@
       "interpolated_fan_count": 641436339,
       "adjusted_interpolated_fan_gain": 3748461,
       "adjusted_fan_gain_cumulative": 24609286
+    },
+    {
+      "friend_viewer_id": 361145262740,
+      "friend_name": "RinOfTheStars",
+      "actual_date": 7,
+      "interpolated_fan_count": 642903667,
+      "adjusted_interpolated_fan_gain": 1467328,
+      "adjusted_fan_gain_cumulative": 26076614
     },
     {
       "friend_viewer_id": 381102926511,
@@ -1755,6 +1826,14 @@
       "adjusted_fan_gain_cumulative": 29980008
     },
     {
+      "friend_viewer_id": 381102926511,
+      "friend_name": "Eclair",
+      "actual_date": 7,
+      "interpolated_fan_count": 560966026,
+      "adjusted_interpolated_fan_gain": 11717540,
+      "adjusted_fan_gain_cumulative": 41697548
+    },
+    {
       "friend_viewer_id": 411751852196,
       "friend_name": "Zangona ",
       "actual_date": 1,
@@ -1801,6 +1880,14 @@
       "interpolated_fan_count": 714807107,
       "adjusted_interpolated_fan_gain": 5554920,
       "adjusted_fan_gain_cumulative": 44476211
+    },
+    {
+      "friend_viewer_id": 411751852196,
+      "friend_name": "Zangona ",
+      "actual_date": 7,
+      "interpolated_fan_count": 720355093,
+      "adjusted_interpolated_fan_gain": 5547986,
+      "adjusted_fan_gain_cumulative": 50024197
     },
     {
       "friend_viewer_id": 455170425753,
@@ -1851,6 +1938,14 @@
       "adjusted_fan_gain_cumulative": 20007514
     },
     {
+      "friend_viewer_id": 455170425753,
+      "friend_name": "luna",
+      "actual_date": 7,
+      "interpolated_fan_count": 342091998,
+      "adjusted_interpolated_fan_gain": 3039516,
+      "adjusted_fan_gain_cumulative": 23047030
+    },
+    {
       "friend_viewer_id": 509885311116,
       "friend_name": "Jazzie",
       "actual_date": 1,
@@ -1897,6 +1992,14 @@
       "interpolated_fan_count": 585408231,
       "adjusted_interpolated_fan_gain": 3336720,
       "adjusted_fan_gain_cumulative": 18195798
+    },
+    {
+      "friend_viewer_id": 509885311116,
+      "friend_name": "Jazzie",
+      "actual_date": 7,
+      "interpolated_fan_count": 587349470,
+      "adjusted_interpolated_fan_gain": 1941239,
+      "adjusted_fan_gain_cumulative": 20137037
     },
     {
       "friend_viewer_id": 520305136898,
@@ -1947,6 +2050,14 @@
       "adjusted_fan_gain_cumulative": 12166106
     },
     {
+      "friend_viewer_id": 520305136898,
+      "friend_name": "Falris",
+      "actual_date": 7,
+      "interpolated_fan_count": 589831670,
+      "adjusted_interpolated_fan_gain": 4150427,
+      "adjusted_fan_gain_cumulative": 16316533
+    },
+    {
       "friend_viewer_id": 523077102286,
       "friend_name": "RuseMaster",
       "actual_date": 1,
@@ -1993,6 +2104,14 @@
       "interpolated_fan_count": 751921336,
       "adjusted_interpolated_fan_gain": 5013172,
       "adjusted_fan_gain_cumulative": 18926849
+    },
+    {
+      "friend_viewer_id": 523077102286,
+      "friend_name": "RuseMaster",
+      "actual_date": 7,
+      "interpolated_fan_count": 761444188,
+      "adjusted_interpolated_fan_gain": 9522852,
+      "adjusted_fan_gain_cumulative": 28449701
     },
     {
       "friend_viewer_id": 552053256654,
@@ -2043,6 +2162,14 @@
       "adjusted_fan_gain_cumulative": 30982143
     },
     {
+      "friend_viewer_id": 552053256654,
+      "friend_name": "Neo Ranga",
+      "actual_date": 7,
+      "interpolated_fan_count": 839919339,
+      "adjusted_interpolated_fan_gain": 4931969,
+      "adjusted_fan_gain_cumulative": 35914112
+    },
+    {
       "friend_viewer_id": 567001260730,
       "friend_name": "Hawk",
       "actual_date": 1,
@@ -2089,6 +2216,14 @@
       "interpolated_fan_count": 721620309,
       "adjusted_interpolated_fan_gain": 3507578,
       "adjusted_fan_gain_cumulative": 14119164
+    },
+    {
+      "friend_viewer_id": 567001260730,
+      "friend_name": "Hawk",
+      "actual_date": 7,
+      "interpolated_fan_count": 730833184,
+      "adjusted_interpolated_fan_gain": 9212875,
+      "adjusted_fan_gain_cumulative": 23332039
     },
     {
       "friend_viewer_id": 611037576323,
@@ -2139,6 +2274,14 @@
       "adjusted_fan_gain_cumulative": 19522961
     },
     {
+      "friend_viewer_id": 611037576323,
+      "friend_name": "Purge",
+      "actual_date": 7,
+      "interpolated_fan_count": 919527844,
+      "adjusted_interpolated_fan_gain": 5234322,
+      "adjusted_fan_gain_cumulative": 24757283
+    },
+    {
       "friend_viewer_id": 620966193012,
       "friend_name": "Uninichu",
       "actual_date": 1,
@@ -2185,6 +2328,14 @@
       "interpolated_fan_count": 873548006,
       "adjusted_interpolated_fan_gain": 7904675,
       "adjusted_fan_gain_cumulative": 38960837
+    },
+    {
+      "friend_viewer_id": 620966193012,
+      "friend_name": "Uninichu",
+      "actual_date": 7,
+      "interpolated_fan_count": 881403571,
+      "adjusted_interpolated_fan_gain": 7855565,
+      "adjusted_fan_gain_cumulative": 46816402
     },
     {
       "friend_viewer_id": 625126838820,
@@ -2235,6 +2386,14 @@
       "adjusted_fan_gain_cumulative": 9542295
     },
     {
+      "friend_viewer_id": 625126838820,
+      "friend_name": "Beep",
+      "actual_date": 7,
+      "interpolated_fan_count": 611156623,
+      "adjusted_interpolated_fan_gain": 1204371,
+      "adjusted_fan_gain_cumulative": 10746666
+    },
+    {
       "friend_viewer_id": 678160846898,
       "friend_name": "xArchive",
       "actual_date": 1,
@@ -2281,6 +2440,14 @@
       "interpolated_fan_count": 2185320517,
       "adjusted_interpolated_fan_gain": 7500772,
       "adjusted_fan_gain_cumulative": 42386662
+    },
+    {
+      "friend_viewer_id": 678160846898,
+      "friend_name": "xArchive",
+      "actual_date": 7,
+      "interpolated_fan_count": 2190359833,
+      "adjusted_interpolated_fan_gain": 5039316,
+      "adjusted_fan_gain_cumulative": 47425978
     },
     {
       "friend_viewer_id": 724000614003,
@@ -2331,6 +2498,14 @@
       "adjusted_fan_gain_cumulative": 16560071
     },
     {
+      "friend_viewer_id": 724000614003,
+      "friend_name": "hawkowl124",
+      "actual_date": 7,
+      "interpolated_fan_count": 777397652,
+      "adjusted_interpolated_fan_gain": 3539805,
+      "adjusted_fan_gain_cumulative": 20099876
+    },
+    {
       "friend_viewer_id": 724145271797,
       "friend_name": "axdzcs",
       "actual_date": 1,
@@ -2377,6 +2552,14 @@
       "interpolated_fan_count": 1008163157,
       "adjusted_interpolated_fan_gain": 1895074,
       "adjusted_fan_gain_cumulative": 18039539
+    },
+    {
+      "friend_viewer_id": 724145271797,
+      "friend_name": "axdzcs",
+      "actual_date": 7,
+      "interpolated_fan_count": 1012202682,
+      "adjusted_interpolated_fan_gain": 4039525,
+      "adjusted_fan_gain_cumulative": 22079064
     },
     {
       "friend_viewer_id": 783294900574,
@@ -2427,6 +2610,14 @@
       "adjusted_fan_gain_cumulative": 20803428
     },
     {
+      "friend_viewer_id": 783294900574,
+      "friend_name": "Mystic＿MrAF",
+      "actual_date": 7,
+      "interpolated_fan_count": 541149865,
+      "adjusted_interpolated_fan_gain": 6302159,
+      "adjusted_fan_gain_cumulative": 27105587
+    },
+    {
       "friend_viewer_id": 851844325037,
       "friend_name": "Hakky",
       "actual_date": 1,
@@ -2473,6 +2664,14 @@
       "interpolated_fan_count": 730863454,
       "adjusted_interpolated_fan_gain": 7839735,
       "adjusted_fan_gain_cumulative": 24261663
+    },
+    {
+      "friend_viewer_id": 851844325037,
+      "friend_name": "Hakky",
+      "actual_date": 7,
+      "interpolated_fan_count": 742619360,
+      "adjusted_interpolated_fan_gain": 11755906,
+      "adjusted_fan_gain_cumulative": 36017569
     },
     {
       "friend_viewer_id": 943682739027,
@@ -2523,6 +2722,14 @@
       "adjusted_fan_gain_cumulative": 16137651
     },
     {
+      "friend_viewer_id": 943682739027,
+      "friend_name": "Zhorast",
+      "actual_date": 7,
+      "interpolated_fan_count": 894441335,
+      "adjusted_interpolated_fan_gain": 1091786,
+      "adjusted_fan_gain_cumulative": 17229437
+    },
+    {
       "friend_viewer_id": 951218984109,
       "friend_name": "Flareon",
       "actual_date": 1,
@@ -2569,6 +2776,14 @@
       "interpolated_fan_count": 673782141,
       "adjusted_interpolated_fan_gain": 4220578,
       "adjusted_fan_gain_cumulative": 38809407
+    },
+    {
+      "friend_viewer_id": 951218984109,
+      "friend_name": "Flareon",
+      "actual_date": 7,
+      "interpolated_fan_count": 677225434,
+      "adjusted_interpolated_fan_gain": 3443293,
+      "adjusted_fan_gain_cumulative": 42252700
     },
     {
       "friend_viewer_id": 969869280881,
@@ -2619,6 +2834,14 @@
       "adjusted_fan_gain_cumulative": 44431424
     },
     {
+      "friend_viewer_id": 969869280881,
+      "friend_name": "CoolkidzfromVN",
+      "actual_date": 7,
+      "interpolated_fan_count": 1472555086,
+      "adjusted_interpolated_fan_gain": 11474518,
+      "adjusted_fan_gain_cumulative": 55905942
+    },
+    {
       "friend_viewer_id": 993413561706,
       "friend_name": "emanmanmanman",
       "actual_date": 1,
@@ -2665,6 +2888,14 @@
       "interpolated_fan_count": 1038752077,
       "adjusted_interpolated_fan_gain": 4435408,
       "adjusted_fan_gain_cumulative": 23229637
+    },
+    {
+      "friend_viewer_id": 993413561706,
+      "friend_name": "emanmanmanman",
+      "actual_date": 7,
+      "interpolated_fan_count": 1043918962,
+      "adjusted_interpolated_fan_gain": 5166885,
+      "adjusted_fan_gain_cumulative": 28396522
     }
   ],
   "month_filter": [
