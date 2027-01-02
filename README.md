@@ -23,17 +23,17 @@ Edit `config/frontend.json`. Clubs inherit the target assigned to their tier:
 
 ```json
 "tierTargets": {
-  "S+": 430000000,
-  "S": 330000000,
-  "A+": 180000000,
-  "A": 110000000,
-  "B+": 40000000
+  "S+": 300000000,
+  "S": 220000000,
+  "A+": 90000000,
+  "A": 60000000,
+  "B+": 30000000
 }
 ```
 
 To give one club a temporary exception, add `"targetOverride": 123000000` to that club. Without an override, every club in the same tier automatically shares the tier target.
 
-The frontend and Chronogenesis updater both define 15 clubs. Dominate (`147185239`) is assigned to A+ and inherits the shared 180 million target. All A clubs inherit the shared 110 million target; B+ clubs inherit 40 million.
+The frontend and Chronogenesis updater both define 16 clubs. Dominate (`147185239`) is assigned to A+ and inherits the shared 90 million target. All A clubs inherit the shared 60 million target; B+ clubs inherit 30 million.
 
 ## Animated daily-report host
 
@@ -102,7 +102,7 @@ A successful cron HTTP response confirms GitHub accepted the trigger. Check the 
 
 The deployed leaderboard reads the public snapshot directly from `main` because bot commits do not trigger GitHub Pages builds. It falls back to the deployed snapshot if that request fails, and then to Chronogenesis if no snapshot is available. Local previews continue to read the local JSON.
 
-`scripts/update-network-leaderboard.mjs` reads the 15 club IDs from `config/frontend.json`, requests each exact circle from uma.moe, and atomically writes `data/network-leaderboard.json`. It prefers `live_rank` and `live_points`, then automatically uses the stable monthly values during rollover. Partial failures preserve the prior row; a total API failure leaves the entire existing snapshot untouched.
+`scripts/update-network-leaderboard.mjs` reads the 16 club IDs from `config/frontend.json`, requests each exact circle from uma.moe, and atomically writes `data/network-leaderboard.json`. It prefers `live_rank` and `live_points`, then automatically uses the stable monthly values during rollover. Partial failures preserve the prior row; a total API failure leaves the entire existing snapshot untouched.
 
 Required environment:
 
